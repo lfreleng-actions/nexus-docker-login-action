@@ -5,6 +5,16 @@
 
 # 🔐 Nexus Docker Login Action
 
+> [!IMPORTANT]
+> **Maintenance mode.** This action receives dependency and security
+> updates and gains no new features. For new workflows, use
+> [`lfreleng-actions/docker-workflows`](https://github.com/lfreleng-actions/docker-workflows),
+> or load credentials with
+> [`lfreleng-actions/credential-load-action`](https://github.com/lfreleng-actions/credential-load-action)
+> and log in with
+> [`docker/login-action`](https://github.com/docker/login-action).
+> We plan to archive this repository once no consumers remain (#131).
+
 Performs `docker login` against the Docker registries exposed by a
 Sonatype Nexus3 instance and, optionally, DockerHub, in a single step.
 
